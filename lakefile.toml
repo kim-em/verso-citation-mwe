@@ -1,0 +1,14 @@
+name = "verso-mwe"
+defaultTargets = ["MWE", "mwe"]
+
+[[require]]
+name = "verso"
+git = "https://github.com/leanprover/verso"
+rev = "v4.29.0-rc3"
+
+[[lean_lib]]
+name = "MWE"
+
+[[lean_exe]]
+name = "mwe"
+root = "Main"
